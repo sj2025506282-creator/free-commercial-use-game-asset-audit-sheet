@@ -499,6 +499,7 @@ Rules:
 | 2026-12-15 | Reddit | Discovery | Daily candidate discovery unavailable |  | Skip | Medium | None | No | `rdt status` reported authenticated, but fresh-list reads for r/godot and r/Unity3D both returned `forbidden: Access forbidden: Resource`. Candidate discovery and live publish gates could not be verified; no DeepSeek review, gate run, or public action was attempted. |
 | 2026-12-16 | Reddit | Discovery | Daily candidate discovery unavailable |  | Skip | Medium | None | No | `rdt status` reported authenticated, but fresh-list reads for r/godot and r/Unity3D both returned `forbidden: Access forbidden: Resource`. Candidate discovery and live publish gates could not be verified; no DeepSeek review, gate run, or public action was attempted. |
 | 2026-12-18 | Reddit | Discovery | Daily candidate discovery unavailable |  | Skip | Medium | None | No | `rdt status` reported authenticated, but fresh-list reads for r/godot and r/Unity3D both returned `forbidden: Access forbidden: Resource`. Candidate discovery and live publish gates could not be verified; no DeepSeek review, gate run, or public action was attempted. |
+| 2026-12-19 | Reddit | Discovery | Daily candidate discovery unavailable |  | Skip | Medium | None | No | `rdt status` reported authenticated, but fresh-list reads for r/godot and r/Unity3D both returned `forbidden: Access forbidden: Resource`. Candidate discovery and live publish gates could not be verified; no DeepSeek review, gate run, or public action was attempted. |
 
 ## Decision Values
 
